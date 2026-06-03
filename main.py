@@ -2,4 +2,8 @@ from agent import Agent
 
 agent = Agent()
 
-print(agent.execute())
+company = input("Enter company name: ")
+
+result = agent.execute(company)
+
+print(result)
