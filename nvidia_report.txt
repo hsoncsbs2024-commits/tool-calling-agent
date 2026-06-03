@@ -1,0 +1,4 @@
+
+Company: NVIDIA
+Current Revenue: 130
+Projected Revenue: 260
